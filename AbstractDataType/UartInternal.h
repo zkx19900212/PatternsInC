@@ -5,7 +5,6 @@
 
 const int MAX_LENGTH = 4096;
 const int DEFAULT_BAUD_RATE = 115200;
-
 struct UartInternal {
     int baud_rate;
     uint8_t* data;
